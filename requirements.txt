@@ -1,0 +1,5 @@
+cryptography>=42
+pyyaml>=6
+apscheduler>=3.10,<4
+tzdata; sys_platform == "win32"
+pytest>=8

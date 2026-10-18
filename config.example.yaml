@@ -1,0 +1,20 @@
+# Example settings for examples/market_window.py. Neutral values for trying the code out;
+# they are not the scanner's production settings.
+
+fetch:
+  close_within_days: 30        # markets closing within this many days
+  max_pages: 100               # safety cap (1,000 markets per page); hitting it is reported
+  min_interval_seconds: 0.15   # client-side rate limit between requests
+
+filter:
+  min_volume: 100              # contracts traded, lifetime
+
+storage:
+  path: data/runs.sqlite
+
+schedule:
+  days: mon                    # comma-separated for several runs a week, e.g. "mon,thu"
+  hour: 7
+  minute: 0
+  timezone: America/New_York
+  startup_delay_minutes: 0     # 0 = always-on machine; >0 = laptop catch-up delay
